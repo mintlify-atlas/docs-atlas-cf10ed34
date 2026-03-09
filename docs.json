@@ -62,7 +62,9 @@
               "admin/configuration",
               "admin/users-permissions",
               "admin/institutions",
-              "admin/system-settings"
+              "admin/system-settings",
+              "admin/integrations",
+              "admin/reporting"
             ]
           },
           {
