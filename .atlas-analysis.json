@@ -1,0 +1,102 @@
+{
+  "projectType": "saas",
+  "projectName": "OpenEyes",
+  "projectDescription": "Open source electronic patient record system for ophthalmology clinics and eye care providers",
+  "theme": "linden",
+  "primaryColor": "#4f5871",
+  "lightColor": "#303c5a",
+  "darkColor": "#b7bbc5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "user-guide/dashboard",
+              "user-guide/patient-management",
+              "user-guide/clinical-workflow",
+              "user-guide/worklists"
+            ]
+          },
+          {
+            "group": "Clinical Modules",
+            "pages": [
+              "modules/overview",
+              "modules/examination",
+              "modules/prescriptions",
+              "modules/operations",
+              "modules/correspondence",
+              "modules/biometry"
+            ]
+          },
+          {
+            "group": "Administration",
+            "pages": [
+              "admin/configuration",
+              "admin/users-permissions",
+              "admin/institutions",
+              "admin/system-settings"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/architecture",
+              "development/modules",
+              "development/testing",
+              "development/contributing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "API Documentation",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/patients",
+              "api/events"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Electronic Patient Records (EPR) for ophthalmology",
+    "Comprehensive clinical examination modules",
+    "Patient demographics and medical history management",
+    "Clinical workflow and worklist management",
+    "Operation booking and theatre management",
+    "Prescription and medication management",
+    "Document generation and correspondence",
+    "Biometry and visual field integration",
+    "Multi-institution and multi-site support",
+    "Role-based access control and permissions",
+    "Clinical audit and reporting",
+    "API for system integrations"
+  ],
+  "publicApiSurface": [
+    "Patient API endpoints",
+    "Event API endpoints",
+    "Authentication endpoints",
+    "Clinical modules (OphCiExamination, OphDrPrescription, OphTrOperationnote)",
+    "Admin controllers",
+    "Dashboard and analytics",
+    "Worklist management",
+    "Document generation"
+  ]
+}
